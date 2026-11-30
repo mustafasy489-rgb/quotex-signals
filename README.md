@@ -1,0 +1,2 @@
+# quotex-signals
+Public
